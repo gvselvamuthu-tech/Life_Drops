@@ -6,7 +6,7 @@ LifeDrops is a responsive, frontend-only blood donation coordination web app tha
 
 ## Live Demo
 
-- **App:** _added after deployment_
+- **App:** https://life-drops-one.vercel.app/
 - **Repository:** https://github.com/gvselvamuthu-tech/Life_Drops
 
 ## Pages
