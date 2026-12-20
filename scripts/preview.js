@@ -1,9 +1,9 @@
-// Zero-dependency static file server for local preview: `npm start`
+﻿// Zero-dependency static file server for local preview: `npm run preview`
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
 
-const ROOT = __dirname;
+const ROOT = path.join(__dirname, '..');
 const PORT = Number(process.env.PORT) || 4173;
 const MIME = {
   '.html': 'text/html; charset=utf-8',

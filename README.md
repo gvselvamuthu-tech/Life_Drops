@@ -44,7 +44,7 @@ LifeDrops is a responsive, frontend-only blood donation coordination web app tha
 ## Run Locally
 
 ```bash
-npm start
+npm run preview
 # open http://localhost:4173
 ```
 
@@ -78,7 +78,7 @@ life drops/
 ├── admin.html          # Admin dashboard
 ├── css/style.css       # All styles
 ├── js/app.js           # All application logic
-├── server.js           # Local preview server (npm start)
+├── scripts/preview.js  # Local preview server (npm run preview)
 └── package.json
 ```
 

@@ -4,7 +4,7 @@
   "description": "LifeDrops – a responsive blood donation coordination web app connecting donors, receivers and volunteers.",
   "private": true,
   "scripts": {
-    "start": "node server.js"
+    "preview": "node scripts/preview.js"
   },
   "keywords": [
     "blood-donation",
