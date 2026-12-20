@@ -1,0 +1,20 @@
+{
+  "name": "life-drops",
+  "version": "1.0.0",
+  "description": "LifeDrops – a responsive blood donation coordination web app connecting donors, receivers and volunteers.",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "blood-donation",
+    "healthcare",
+    "html",
+    "css",
+    "javascript",
+    "localstorage"
+  ],
+  "author": "Selvamuthu V",
+  "license": "ISC",
+  "type": "commonjs"
+}

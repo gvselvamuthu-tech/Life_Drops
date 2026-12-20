@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LifeDrops demo administration dashboard.">
+  <title>Admin Dashboard | LifeDrops</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23ed3d5f' d='M16 2C11 9 5 15 5 21a11 11 0 0 0 22 0c0-6-6-12-11-19z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="admin">
+  <div id="site-nav"></div>
+  <main class="content-width page-main">
+    <section id="admin-login" class="admin-login reveal">
+      <p class="eyebrow">Restricted demo area</p>
+      <h1>Admin sign in</h1>
+      <p>Review records and medical certificates from this browser only.</p>
+      <form id="admin-login-form" class="admin-login-form" novalidate>
+        <label>User ID<input name="userId" autocomplete="username" required placeholder="Admin user ID"></label>
+        <label>Password<input name="password" type="password" autocomplete="current-password" required placeholder="Admin password"></label>
+        <div id="admin-login-message" class="form-message" role="alert"></div>
+        <button class="button button-primary" type="submit">Unlock dashboard</button>
+      </form>
+      <p class="demo-credentials">Demo accounts: <strong>admin123</strong> / <strong>LifeDrops2026!</strong> or <strong>volunteer_admin</strong> / <strong>Volunteer2026!</strong></p>
+      <p class="field-note">Demo login only. Not secure. This frontend session does not protect data in a real production environment.</p>
+    </section>
+    <section id="admin-dashboard" class="hidden">
+      <header class="page-intro admin-header reveal"><div><p class="eyebrow">Operations desk</p><h1>LifeDrops Admin</h1><p>Manage demo records and review certificate submissions. Final donor eligibility remains a qualified medical professional's decision.</p></div><div class="account-menu-wrap"><button id="admin-account-button" class="account-button" type="button" aria-expanded="false" aria-haspopup="menu"><span class="admin-avatar">A</span><span><strong id="active-admin-name">Admin</strong><small id="active-admin-role">Demo access</small></span><span>⌄</span></button><div id="admin-account-menu" class="account-menu hidden" role="menu"><button id="admin-logout" type="button" role="menuitem">Logout</button><button id="admin-switch-account" type="button" role="menuitem">Switch Account</button></div></div></header>
+      <div class="stats-grid" aria-label="Admin statistics"><article><span>♥</span><strong id="admin-stat-donors">0</strong><small>Donors</small></article><article><span>!</span><strong id="admin-stat-requests">0</strong><small>Requests</small></article><article><span>♧</span><strong id="admin-stat-volunteers">0</strong><small>Volunteers</small></article><article><span>▣</span><strong id="admin-stat-certificates">0</strong><small>Certificates</small></article></div>
+      <section class="data-section"><div class="section-heading compact"><h2>Donor management</h2><span class="data-caption">90-day cooldown enforced</span></div><div class="table-wrap"><table><thead><tr><th>Name</th><th>Blood</th><th>Area</th><th>Availability</th><th>Certificate</th><th>Action</th></tr></thead><tbody id="admin-donors"></tbody></table></div></section>
+      <section class="data-section"><div class="section-heading compact"><h2>Blood request management</h2></div><div class="table-wrap"><table><thead><tr><th>Patient</th><th>Blood</th><th>Units</th><th>Hospital</th><th>Urgency</th><th>Action</th></tr></thead><tbody id="admin-requests"></tbody></table></div></section>
+      <section class="data-section"><div class="section-heading compact"><h2>Volunteer management</h2></div><div class="table-wrap"><table><thead><tr><th>Name</th><th>Area</th><th>Phone</th><th>Help Type</th><th>Action</th></tr></thead><tbody id="admin-volunteers"></tbody></table></div></section>
+      <p class="admin-safety">Certificate review is a demo workflow. Do not treat an uploaded file or an admin action as medical approval.</p>
+    </section>
+    <section id="donor-detail-panel" class="donor-detail-panel hidden" aria-labelledby="donor-detail-title" aria-modal="true" role="dialog"><div class="detail-header"><div><p class="eyebrow">Private admin view</p><h2 id="donor-detail-title">Donor details</h2></div><button id="close-donor-details" class="icon-button" type="button" aria-label="Close donor details">×</button></div><div id="donor-detail-content"></div></section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>
